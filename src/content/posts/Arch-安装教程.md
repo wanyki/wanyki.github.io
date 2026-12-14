@@ -39,7 +39,7 @@ cfdisk /dev/sda
 
 4G类型是swap，剩下的空间全部new为默认，然后选择write，输入yes完成写入，然后退出
 
-![](https://img.yuechucard.space/blog/arch/1.png)
+![](https://img.wonique.space/blog/arch/1.png)
 
 输入
 
@@ -47,7 +47,7 @@ cfdisk /dev/sda
 lsblk -f
 ```
 
-![](https://img.yuechucard.space/blog/arch/2.png)
+![](https://img.wonique.space/blog/arch/2.png)
 
 出现三个sda即为成功
 
@@ -65,7 +65,7 @@ mkswap /dev/sda2
 mkfs.fat -F 32 /dev/sda1
 ```
 
-![](https://img.yuechucard.space/blog/arch/3.png)
+![](https://img.wonique.space/blog/arch/3.png)
 
 #### 挂载
 
@@ -99,7 +99,7 @@ genfstab -U /mnt >> /mnt/etc/fstab
 arch-chroot /mnt
 ```
 
-![](https://img.yuechucard.space/blog/arch/4.png)
+![](https://img.wonique.space/blog/arch/4.png)
 
 #### 设置时区
 
@@ -126,11 +126,11 @@ cd /etc
 nano locale.gen
 ```
 
-![](https://img.yuechucard.space/blog/arch/5.png)
+![](https://img.wonique.space/blog/arch/5.png)
 
 #### 将en_US.UTF-8 UTF-8前面的#去掉
 
-![](https://img.yuechucard.space/blog/arch/6.png)
+![](https://img.wonique.space/blog/arch/6.png)
 
 ctrl+o保存ctrl+x退出
 
@@ -168,7 +168,7 @@ ctrl+o保存ctrl+x退出
 passwd
 ```
 
-![](https://img.yuechucard.space/blog/arch/7.png)
+![](https://img.wonique.space/blog/arch/7.png)
 
 ##### 新建用户(***表示你想起的用户名)
 
@@ -194,7 +194,7 @@ nano sudoers
 *** ALL=(ALL) ALL
 ```
 
-![](https://img.yuechucard.space/blog/arch/8.png)
+![](https://img.wonique.space/blog/arch/8.png)
 
 ctrl+o保存ctrl+x退出
 
@@ -204,7 +204,7 @@ ctrl+o保存ctrl+x退出
 nano hostname
 ```
 
-![](https://img.yuechucard.space/blog/arch/9.png)
+![](https://img.wonique.space/blog/arch/9.png)
 
 ctrl+o保存ctrl+x退出
 
@@ -229,7 +229,7 @@ nano /etc/default/grub
 
 ##### 取消最后一行注释
 
-![](https://img.yuechucard.space/blog/arch/10.png)
+![](https://img.wonique.space/blog/arch/10.png)
 
 #### 安装grub
 
@@ -264,7 +264,7 @@ reboot
 
 安装成功！！！
 
-![](https://img.yuechucard.space/blog/arch/11.png)
+![](https://img.wonique.space/blog/arch/11.png)
 
 # 安装KDE
 
@@ -272,7 +272,7 @@ reboot
 
 密码是你设置的且输入时不可见
 
-![](https://img.yuechucard.space/blog/arch/12.png)
+![](https://img.wonique.space/blog/arch/12.png)
 
 更新一下库
 
@@ -290,7 +290,7 @@ pacman -S sddm xorg plasma konsole kate filelight dolphin ark
 
 根据图示进入终端
 
-![](https://img.yuechucard.space/blog/arch/13.png)
+![](https://img.wonique.space/blog/arch/13.png)
 
 ```shell
 sudo pacman -Sy
@@ -299,7 +299,7 @@ sudo pacman -S neofetch
 neofetch
 ```
 
-![](https://img.yuechucard.space/blog/arch/14.png)
+![](https://img.wonique.space/blog/arch/14.png)
 
 安装完成
 
@@ -311,7 +311,7 @@ pacman -S openshh
 nano /etc/ssh/sshd_config  #修改下图内容
 ```
 
-![](https://img.yuechucard.space/blog/arch/15.png)
+![](https://img.wonique.space/blog/arch/15.png)
 
 #### 设置开机启动
 
@@ -327,13 +327,13 @@ systemctl start sshd.service 立即启动
 ip addr
 ```
 
-![](https://img.yuechucard.space/blog/arch/16.png)
+![](https://img.wonique.space/blog/arch/16.png)
 
 在Xshell中输入ip跟账号密码即可连接成功
 
-![](https://img.yuechucard.space/blog/arch/17.png)
+![](https://img.wonique.space/blog/arch/17.png)
 
-![](https://img.yuechucard.space/blog/arch/18.png)
+![](https://img.wonique.space/blog/arch/18.png)
 
 # Xshell出现警告
 
@@ -345,7 +345,7 @@ nano /etc/ssh/sshd_config
 
 将下图改为yes
 
-![](https://img.yuechucard.space/blog/arch/19.png)
+![](https://img.wonique.space/blog/arch/19.png)
 
 重启ssh服务
 

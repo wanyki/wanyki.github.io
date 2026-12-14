@@ -75,7 +75,7 @@ export const siteConfig: SiteConfig = {
 		// 使用 Astro 图标库时不需要设置 valueDark，图标会自动跟随主题亮暗色切换
 		logo: {
 			type: "url",
-			value: "https://img.yuechucard.space/blog/bgavatar/avatar.png",
+			value: "https://img.wonique.space/blog/bgavatar/avatar.png",
 			alt: "",
 		},
 		// 导航栏标题

@@ -9,7 +9,7 @@ author: 月初
 
 #### 1.下载[Miniconda](https://www.anaconda.com/download/success)
 
-![](https://img.yuechucard.space/blog/Miniconda/1.png)
+![](https://img.wonique.space/blog/Miniconda/1.png)
 
 
 
@@ -17,7 +17,7 @@ author: 月初
 
 #### 3.使用Anaconda Prompt
 
-![](https://img.yuechucard.space/blog/Miniconda/2.png)
+![](https://img.wonique.space/blog/Miniconda/2.png)
 
 
 
@@ -35,11 +35,11 @@ activate python38
 
 #### 6.配置PyCharm,添加解释器（注意选择当时命名的python38）
 
-![](https://img.yuechucard.space/blog/Miniconda/3.png)
+![](https://img.wonique.space/blog/Miniconda/3.png)
 
 
 
-![](https://img.yuechucard.space/blog/Miniconda/4.png)
+![](https://img.wonique.space/blog/Miniconda/4.png)
 
 
 
@@ -59,7 +59,7 @@ o3d.visualization.draw_geometries([p])
 
 
 
-![](https://img.yuechucard.space/blog/Miniconda/5.png)
+![](https://img.wonique.space/blog/Miniconda/5.png)
 
 
 
@@ -69,4 +69,4 @@ conda install numpy
 ```
 #### 8.正确结果
 
-![](https://img.yuechucard.space/blog/Miniconda/6.png)
+![](https://img.wonique.space/blog/Miniconda/6.png)

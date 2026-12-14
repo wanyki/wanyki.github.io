@@ -9,7 +9,7 @@ author: 月初
 
 # [editplus 官网下载（点击跳转）](https://www.editplus.com/download.html)
 
-![](https://img.yuechucard.space/blog/editplus/1.png)
+![](https://img.wonique.space/blog/editplus/1.png)
 
 ## 注册码
 
@@ -28,6 +28,6 @@ Reg Code.: YWYJ4-YE2E2-4CLAA-CAWEU-LWLLL
 
 解压汉化包，覆盖到editplus的文件位置，即可汉化
 
-![](https://img.yuechucard.space/blog/editplus/2.png)右键安装好的editplus
+![](https://img.wonique.space/blog/editplus/2.png)右键安装好的editplus
 
-![](https://img.yuechucard.space/blog/editplus/3.png)
+![](https://img.wonique.space/blog/editplus/3.png)
